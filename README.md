@@ -1,24 +1,37 @@
 ## Who Am I
 
-Self-taught software engineer building systems that make complex work feel simple.
+Self-taught Software Engineer building systems that make complex work feel simple.
 
-I design platforms, automation tools, and developer workflows that turn manual processes into reliable systems.
+I enjoy designing platforms, automation tools, and developer workflows that transform manual processes into reliable, scalable systems.
 
-Most of what I build comes from problems I encounter in the real world:
+Most of the projects I build start with real problems I’ve experienced:
 
-• Engineers blocked by slow processes  
-• Teams drowning in manual work  
-• Systems that should have been automated  
-• Projects that need clearer structure and planning
+* Engineers slowed down by repetitive processes
+* Teams overwhelmed by manual operations
+* Workflows that should be automated
+* Systems that need better structure, visibility, and reliability
 
-I build tools that remove friction — software that people actually depend on.
+I believe the best software removes friction instead of adding more complexity.
 
-I'm especially interested in applying technology to industries where better systems can make a real difference:
+What I’m interested in
 
-• Finance — improving visibility, automation, and decision-making  
-• Healthcare — simplifying workflows and reducing operational burden
+* ⚙️ Platform Engineering
+* 🚀 Internal Developer Platforms (IDPs)
+* 🤖 AI-powered Developer Tools
+* ☁️ Cloud Infrastructure & Automation
+* 📊 System Design & Developer Experience
+* 🏗️ Building products from idea to production
+
+Industries I want to make an impact in
+
+Finance
+I’m fascinated by how technology powers financial systems and improves the everyday lives of millions of people through secure, reliable, and efficient services.
+
+Healthcare
+I believe better software can help healthcare professionals spend less time on administrative work and more time improving patient outcomes.
 
 I build the tools I wish existed.
+
 ## Tech Stack
 
 ### Languages, Scripting & Web
