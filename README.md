@@ -4,6 +4,12 @@ Self-taught Software Engineer building systems that make complex work feel simpl
 
 I enjoy designing platforms, automation tools, and developer workflows that transform manual processes into reliable, scalable systems.
 
+[![Website](https://img.shields.io/badge/weeehaoooz.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://weeehaoooz.dev)
+[![Talos UI](https://img.shields.io/badge/talos.weeehaooz.dev-000000?style=for-the-badge&logo=angular&logoColor=DD0031)](https://talos.weeehaooz.dev)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@weeehaoooz)
+
+---
+
 Most of the projects I build start with real problems I’ve experienced:
 
 * Engineers slowed down by repetitive processes
@@ -13,7 +19,7 @@ Most of the projects I build start with real problems I’ve experienced:
 
 I believe the best software removes friction instead of adding more complexity.
 
-What I’m interested in
+### What I’m interested in
 
 * ⚙️ Platform Engineering
 * 🚀 Internal Developer Platforms (IDPs)
@@ -22,15 +28,20 @@ What I’m interested in
 * 📊 System Design & Developer Experience
 * 🏗️ Building products from idea to production
 
-Industries I want to make an impact in
+### Featured Work & Writing
 
-Finance
-I’m fascinated by how technology powers financial systems and improves the everyday lives of millions of people through secure, reliable, and efficient services.
+* 🌐 **Portfolio & Playground:** [weeehaoooz.dev](https://weeehaoooz.dev)
+* 🧩 **Talos Design System / UI:** [talos.weeehaooz.dev](https://talos.weeehaooz.dev)
+* ✍️ **Technical Articles & Insights:** [medium.com/@weeehaoooz](https://medium.com/@weeehaoooz)
 
-Healthcare
-I believe better software can help healthcare professionals spend less time on administrative work and more time improving patient outcomes.
+### Industries I want to make an impact in
 
-I build the tools I wish existed.
+* **Finance:** I’m fascinated by how technology powers financial systems and improves the everyday lives of millions of people through secure, reliable, and efficient services.
+* **Healthcare:** I believe better software can help healthcare professionals spend less time on administrative work and more time improving patient outcomes.
+
+> *I build the tools I wish existed.*
+
+---
 
 ## Tech Stack
 
@@ -39,7 +50,7 @@ I build the tools I wish existed.
 ![NodeJS](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=339933)
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![Python](https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=3776AB)
-![Golang](https://img.shields.io/badge/Go-000000?logo=Go&logoColor=white&style=for-the-badge&logoColor=00ADD8)
+![Golang](https://img.shields.io/badge/Go-000000?logo=Go&style=for-the-badge&logoColor=00ADD8)
 ![Angular](https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=DD0031)
 ![React](https://img.shields.io/badge/react-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=02569B)
